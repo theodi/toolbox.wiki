@@ -1,0 +1,12 @@
+If you’re a developer interested in Open Data **and** familiar with any of the following technologies, we’d like to interest you in collaborating on our Toolbox
+ 
+* Ruby
+* Ruby on Rails
+* Node.js
+* HTML, CSS and Javascript Frameworks
+
+By participating in this project, you agree to abide by our [Code of Conduct](https://github.com/theodi/bothan/blob/master/.github/CODE_OF_CONDUCT.md).
+
+If this is your first time contributing to the ODI’s codebase you will need to [create a fork of this repository](https://help.github.com/articles/fork-a-repo/).
+
+Each tool's README contains instructions to get your Development environment running locally. There will be additional instructions on running the test suite for each repo. Consult these prior to making any contribution.
