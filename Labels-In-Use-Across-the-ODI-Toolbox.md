@@ -10,20 +10,29 @@ Subcategories: - admin:invalid; admin:duplicate; admin:wont-fix
 `status:<child-term>`  
 Subcategories - status:requires-replication; status:on-hold; status:in-progress 
 
+The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  
+
+**Feedback**  
+`feedback:<child-term>`
+
+Subcategories - f:feature-request; f:question; f:help-wanted
+
+The feedback category has two important functions - feature requests and discussions. Any issue which isn't an enhancement or a bug that amounts to a request for a feature addition should be labelled with `f:feature-request`. Any issue which escapes categorisation from the other main categories should be labelled as either `f:question` or `f:help-wanted`.  
+It's important to note that feature requests should lead on the technical detail and motivation for the addition. Discussion on which feature requests to prioritise takes place on the [ODI Public Roadmap](https://trello.com/b/2xc7Q0kd/labs-public-toolbox-roadmap) - linking a card on that board to a ticket on the repo is the desired workflow.   
+
 **Enhancements**  
 `enhance:<child-term>`
 
 Subcategories - enhance:UX; enhance:backend; enhance:UI
+
+The enhancements category is intended to capture issues relating to improving or optimising User Experience. For example user facing or user encountered improvements should be labelled with `enhance:UX` whereas improvements that can be accomplished by optimising the backend code should be labelled `enhance:backend`  
 
 **Problems**  
 `problem:<child-term>`
 
 Subcategories - problem:bug; problem:production; problem:security;
 
-**Feedback**  
-`feedback:<child-term>`
-
-Subcategories - f:question; feedback:discussion; f:help-wanted
+The problems category captures any errors reported on a toolbox. Bugs refers to user facing or user encountered errors. Production refers to errors that developers working on the code may encounter while setting up a local dev environment or while they are working on a separate issue - these are generally problems that an end user will not encounter. 
 
 **Platform**
 
