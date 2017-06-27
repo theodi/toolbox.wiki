@@ -1,3 +1,13 @@
+### Setting up your dev environment
+
+#### Assumptions 
+
+* Windows
+* Linux
+At the ODI we do not use these platforms for development. If you use either OS for OSS development with the languages and libraries that we do please consider contributing some documentation to this README 
+* Mac
+All subsequent instructions in this guide are intended for Mac OSX platforms. We’ve included the instructions relevant for the most recent release of OSX
+
 #### Development Tools
  
 [Git](https://help.github.com/articles/set-up-git/): Git is a version control system prerequisite to distributed software development
@@ -8,14 +18,6 @@ Feel free to use whatever text editor or IDE you prefer for coding. If you’re 
 * [Jekyll](https://atom.io/packages/jekyll) 
 * [Pretty JSON](https://atom.io/packages/pretty-json)
 * [RubySyntaxReplacer](https://atom.io/packages/ruby-syntax-replacer)
-
-#### Setting up your dev environment
-
-* Windows
-* Linux
-    * At the ODI we do not use these platforms for development. If you use either OS for OSS development with the languages and libraries that we do please consider contributing some documentation to this README 
-* Mac
-    * All subsequent instructions in this guide are intended for Mac OSX platforms. We’ve included the instructions relevant for the most recent release of OSX
 
 ##### Ruby Development Tools
  
