@@ -1,4 +1,4 @@
-We aren't just looking for developers, there are many ways to contribute to the Toolbox. We welcome contributions of ideas, bug reports, usability research/feedback, documentation, code, and more! 
+We aren't just looking for developers, there are many ways to contribute to the Toolbox. We welcome contributions of ideas, bug reports, feedback, documentation, code, and more! 
 
 ### Ideas/Feature Requests
 
