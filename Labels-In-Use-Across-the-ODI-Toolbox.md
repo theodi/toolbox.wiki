@@ -36,12 +36,21 @@ The problems category captures any errors reported on a toolbox. Bugs refers to 
 
 **Platform**
 
+Subcategories- platform:Linux; platform:OSX; platform:Windows; platform:IE
+
 **Functionality**  
 `fn:<child-term>`  
 
 Subcategories  
 The Functionality Category is distinct in having two tiers of subcategory
 
-There are a set number of subcategories labelled in this conventions `fn:SnakeCaseCategory` that apply across all of the toolbox. These categories have the colour #0e8a16  
+There are a set number of subcategories labelled in this conventions `fn:SnakeCaseCategory` that apply across all of the toolbox. These categories have the colour #0e8a16, and currently include;
+- fn:Documentation 
+- fn:Performance
+- fn:Styling
+- fn:Usability
+- fn:UserManagement
+- fn:Notification 
+- fn:Localisation
 There are additionally a number of functionality subcategories labelled in the convention `fn:hyphen-cased-category`. These labels have the colour #c2e0c6 and apply only to a single toolbox application only
 
