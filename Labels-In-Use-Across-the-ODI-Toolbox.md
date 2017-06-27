@@ -12,6 +12,8 @@ Subcategories - status:requires-replication; status:on-hold; status:in-progress
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  
 
+![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/base_toolbox_labels.png)
+
 **Feedback**  
 `feedback:<child-term>`
 
