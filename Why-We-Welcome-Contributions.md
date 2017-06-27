@@ -8,4 +8,4 @@ We’re focusing on opening the ODI Toolbox to open source contributions to enab
 
 [Contributing Code](https://github.com/theodi/toolbox/wiki/Contributing-Code)  
 [Code Review Process](https://github.com/theodi/toolbox/wiki/Code-Review-Process)   
-[Getting Started](https://github.com/theodi/toolbox/wiki/Getting-Started)  
+[Developers Guide: Getting Started](https://github.com/theodi/toolbox/wiki/Developers-Guide:-Getting-Started) 
