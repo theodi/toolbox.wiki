@@ -22,7 +22,7 @@ We’re not just interested in catching bugs - if you notice something that coul
 
 **Writing An Issue**
 
-In order for us to best respond to the issue, we need as much information about the issue as you can provide. Please fill in as many sections as apply from our [issue ticket template](https://github.com/theodi/toolbox/tree/master/.github//ISSUE_TEMPLATE.md) to provide us with as much detail as possible. Provide a descriptive name for your issue. You may select a [label for your issue](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox) but keep in mind that labels may be renamed
+In order for us to best respond to the issue, we need as much information about the issue as you can provide. Please fill in as many sections as apply from our [issue ticket template](https://github.com/theodi/toolbox/tree/master/.github/ISSUE_TEMPLATE.md) to provide us with as much detail as possible. Provide a descriptive name for your issue. You may select a [label for your issue](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox) but keep in mind that labels may be renamed
 
 ### Contribute code to our Toolbox
 
