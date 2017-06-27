@@ -20,7 +20,7 @@ We can’t keep track of all the snags that arise across the Toolbox, so if you 
 **Suggest a minor enhancement:** 
 We’re not just interested in catching bugs - if you notice something that could be improved about the Tool - whether it’s an interface enhancement or an optimisation suggestion we’re interested to hear from you
 
-** Writing An Issue**
+**Writing An Issue**
 
 In order for us to best respond to the issue, we need as much information about the issue as you can provide. Please fill in as many sections as apply from our [issue ticket template](https://github.com/theodi/toolbox/tree/master/.github//ISSUE_TEMPLATE.md) to provide us with as much detail as possible. Provide a descriptive name for your issue. You may select a [label for your issue](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox) but keep in mind that labels may be renamed
 
