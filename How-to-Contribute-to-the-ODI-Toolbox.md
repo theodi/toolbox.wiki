@@ -2,7 +2,7 @@ We aren't just looking for developers, there are many ways to contribute to the 
 
 ### Ideas/Feature Requests
 
-Your idea for a feature addition may already exist in the issues for a given tool. The first place to check is our Public Roadmap (see below). If the gist of your idea isn't in the issue backlog or the public roadmap, consider raising in our [public gitter channel](https://gitter.im/theodi/toolbox) or [adding an issue](https://github.com/theodi/toolbox/wiki/How-to-Contribute-to-the-ODI-Toolbox#file-an-issue-for-resolution) labelled with `f:feature-request`. To discuss your idea privately, please email it to labs@theodi.org.
+Your idea for a feature addition may already exist in the issues for a given tool. The first place to check is our Public Roadmap (see [below](https://github.com/theodi/toolbox/wiki/How-to-Contribute-to-the-ODI-Toolbox#provide-feedback-on-the-public-roadmap)). If the gist of your idea isn't in the issue backlog or the public roadmap, consider raising in our [public gitter channel](https://gitter.im/theodi/toolbox) or [adding an issue](https://github.com/theodi/toolbox/wiki/How-to-Contribute-to-the-ODI-Toolbox#file-an-issue-for-resolution) labelled with `f:feature-request`. To discuss your idea privately, please email it to labs@theodi.org.
 
 ### Provide Feedback on the Public Roadmap
 
