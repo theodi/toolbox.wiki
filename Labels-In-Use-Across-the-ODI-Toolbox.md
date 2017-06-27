@@ -1,6 +1,6 @@
 The ODI Toolbox utilises Github labels for organising tickets. Colour coding and prefixing of labels are employed to aid navigation. There are N parent labels, with at most 3 children/subcategories per parent/category (with the exception of the functionality categories). The Labels categories and subcategories are as follows.
 
-[pic to indicate colour coding]  
+[pics to indicate colour coding]  
 
 **Administrative**  
 `admin:<child-term>`  
