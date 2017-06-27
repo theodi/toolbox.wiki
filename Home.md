@@ -29,4 +29,4 @@ Hopefully this brief example gives a sense of what we’re trying to build with 
 [How to Contribute to the ODI Toolbox](https://github.com/theodi/toolbox/wiki/How-to-Contribute-to-the-ODI-Toolbox)  
 [Contributing Code](https://github.com/theodi/toolbox/wiki/Contributing-Code)  
 [Code Review Process](https://github.com/theodi/toolbox/wiki/Code-Review-Process)   
-[Getting Started](https://github.com/theodi/toolbox/wiki/Getting-Started)  
+[Developers Guide: Getting Started](https://github.com/theodi/toolbox/wiki/Developers-Guide:-Getting-Started) 
