@@ -3,7 +3,7 @@
 #### Assumptions 
 
 * Windows
-* Linux
+* Linux  
 At the ODI we do not use these platforms for development. If you use either OS for OSS development with the languages and libraries that we do please consider contributing some documentation to this README 
 * Mac
 All subsequent instructions in this guide are intended for Mac OSX platforms. We’ve included the instructions relevant for the most recent release of OSX
