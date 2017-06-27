@@ -9,6 +9,7 @@ By participating in this project, you agree to abide by our [Code of Conduct](ht
 
 Before you start coding, please reach out to us either on our [gitter channel](https://gitter.im/theodi/toolbox) or by tagging a repository administrator on the issue ticket you are interested in contributing towards to indicate your interest in helping.
 
-If this is your first time contributing to the ODI’s codebase you will need to [create a fork of this repository](https://help.github.com/articles/fork-a-repo/).
-
 Each tool's README contains instructions to get your Development environment running locally. There will be additional instructions on running the test suite for each repo. Consult these prior to making any contribution.
+
+If this is your first time contributing to the ODI’s codebase you will need to [create a fork of this repository](https://help.github.com/articles/fork-a-repo/). See the [next section](https://github.com/theodi/toolbox/wiki/Code-Review-Process) for more on this.
+
