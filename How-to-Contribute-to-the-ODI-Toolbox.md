@@ -26,4 +26,4 @@ In order for us to best respond to the issue, we need as much information about 
 
 ### Contribute code to our Toolbox
 
-see the next sections for full details
+see the [next section](https://github.com/theodi/toolbox/wiki/Contributing-Code) for full details
