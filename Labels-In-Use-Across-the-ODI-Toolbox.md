@@ -59,5 +59,5 @@ There are a set number of subcategories labelled in this conventions `fn:SnakeCa
 - fn:Notification 
 - fn:Localisation
 
-There are additionally a number of functionality subcategories labelled in the convention `fn:hyphen-cased-category`. These labels have the colour #c2e0c6 and apply only to a single toolbox application only
+There are additionally a number of functionality subcategories labelled in the convention `fn:hyphen-cased-category`. These labels have the colour #c2e0c6 and apply only to selected toolbox applications. An example of this would be the category `fn:questionairre` which is a suitable label for both Open Data Certificates and Open Data Pathway but less applicable to the Data Publication Applications in the Toolbox.
 
