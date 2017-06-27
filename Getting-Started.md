@@ -50,3 +50,8 @@ Finally install bundle
 ##### Rails Development Tools
  
 Ruby on Rails additionally requires you install and run Redis (Postgres) and MySQL servers. If you already have these on your development machine you can skip their respective install steps in this [following guide](https://gorails.com/setup/osx/10.12-sierra)
+
+##### Install and Run Your Tool of Preference
+
+Your machine should now be ready to clone one of the Toolbox applications locally. Please consult the #Development and #development-running-the-full-application-locally headings within the README for the application you wish to run locally.
+These sections will walk you through the ruby version, environment variables and other prerequisites needed for your Toolbox application of choice
