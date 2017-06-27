@@ -10,9 +10,11 @@ Subcategories: - admin:invalid; admin:duplicate; admin:wont-fix
 `status:<child-term>`  
 Subcategories - status:requires-replication; status:on-hold; status:in-progress 
 
-The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  
+The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
 ![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/base_toolbox_labels.png)
+
+This group of three categories are envisioned as the anchor labels insofar as all issues filed against a repository are likely to contain one of the following. Accordingly it is also envisioned that no more than one subcategory of each parent category will apply to a given issue ticket.
 
 **Feedback**  
 `feedback:<child-term>`
@@ -36,6 +38,8 @@ Subcategories - problem:bug; problem:production; problem:security;
 
 The problems category captures any errors reported on a toolbox. Bugs refers to user facing or user encountered errors. Production refers to errors that developers working on the code may encounter while setting up a local dev environment or while they are working on a separate issue - these are generally problems that an end user will not encounter. 
 
+The following parent categories are envisioned as descriptive supplements to the above three categories of `feedback` `enhancement` `problems`. Whereas no more than one child category of each of the preceding will apply to a given ticket it would be permissible for multiple functionality labels to apply to a given issue ticket
+
 **Platform**
 
 Subcategories- platform:Linux; platform:OSX; platform:Windows; platform:IE
@@ -54,5 +58,6 @@ There are a set number of subcategories labelled in this conventions `fn:SnakeCa
 - fn:UserManagement
 - fn:Notification 
 - fn:Localisation
+
 There are additionally a number of functionality subcategories labelled in the convention `fn:hyphen-cased-category`. These labels have the colour #c2e0c6 and apply only to a single toolbox application only
 
