@@ -10,7 +10,7 @@ We’re not just interested in catching bugs - if you notice something that coul
 
 ### Provide Feedback on the Public Roadmap
 
-The Public Roadmap board lists cards for new features or improvements to these tools, and is intended as an overview of upcoming developments for each tool in the Toolbox.
+The Public Roadmap lists **cards** for new features or improvements to Toolbox applications, and is intended as an overview of upcoming developments for each tool in the Toolbox.
 The Roadmap tracks future directions for each of the toolbox. You can consider it as the feature backlog for the entire toolbox and per toolbox application. 
 You can also vote and comment on cards to express which ones are most important to you
 
