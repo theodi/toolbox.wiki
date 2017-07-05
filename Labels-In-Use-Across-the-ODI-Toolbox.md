@@ -29,9 +29,9 @@ It's important to note that feature requests should lead on the technical detail
 **Improvements**  
 `enhance:<child-term>`
 
-Subcategories - enhancement; enhance:UX; enhance:UI; e:optimisation
+Subcategories - i:enhancement; i:UX; i:UI; i:optimisation
 
-The enhancements category is intended to capture issues relating to improving or optimising User Experience. For example user facing or user encountered improvements should be labelled with `enhance:UX` whereas improvements that can be accomplished by optimising the non-user facing code should be labelled `e:optimisation`. Any issues with this label should utilise the functionality labels for greater granularity of specifying the issue  
+The Improvements category is intended to capture issues relating to enhancing or optimising User Experience. For example user facing or user encountered improvements should be labelled with `i:enhancement` whereas improvements that pertain to non-user facing code should be labelled `i:optimisation`. Any issues with this label should utilise the functionality labels for greater granularity of specifying the issue  
 
 **Problems**  
 `problem:<child-term>`
