@@ -6,11 +6,11 @@ All the labels common to each toolbox tool are duplicated within this repository
 
 **Administrative**  
 `admin:<child-term>`  
-Subcategories: - admin:invalid; admin:duplicate; admin:wont-fix  
+Example Subcategories: - admin:invalid; admin:duplicate; admin:wont-fix  
 
 **Status**   
 `status:<child-term>`  
-Subcategories - status:requires-replication; status:on-hold; status:in-progress 
+Example Subcategories - status:requires-replication; status:on-hold; status:in-progress 
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
@@ -21,7 +21,7 @@ This group of three categories are envisioned as the anchor labels insofar as al
 **Feedback**  
 `feedback:<child-term>`
 
-Subcategories - f:feature-request; f:question; f:help-wanted
+Example Subcategories - f:feature-request; f:question; f:help-wanted
 
 The feedback category has two important functions - feature requests and discussions. Any issue which isn't an enhancement or a bug that amounts to a request for a feature addition should be labelled with `f:feature-request`. Any issue which escapes categorisation from the other main categories should be labelled as either `f:question` or `f:help-wanted`.  
 It's important to note that feature requests should lead on the technical detail and motivation for the addition. Discussion on which feature requests to prioritise takes place on the [ODI Public Roadmap](https://trello.com/b/2xc7Q0kd/labs-public-toolbox-roadmap) - linking a card on that board to a ticket on the repo is the desired workflow.   
@@ -29,22 +29,24 @@ It's important to note that feature requests should lead on the technical detail
 **Improvements**  
 `enhance:<child-term>`
 
-Subcategories - i:enhancement; i:UX; i:UI; i:optimisation
+Example Subcategories - i:enhancement; i:UX; i:UI; i:optimisation
 
 The Improvements category is intended to capture issues relating to enhancing or optimising User Experience. For example user facing or user encountered improvements should be labelled with `i:enhancement` whereas improvements that pertain to non-user facing code should be labelled `i:optimisation`. Any issues with this label should utilise the functionality labels for greater granularity of specifying the issue  
 
 **Problems**  
 `problem:<child-term>`
 
-Subcategories - problem:bug; problem:production; problem:security;
+Example Subcategories - problem:bug; problem:production; problem:security;
 
 The problems category captures any errors reported on a toolbox. Bugs refers to user facing or user encountered errors. Production refers to errors that developers working on the code may encounter while setting up a local dev environment or while they are working on a separate issue - these are generally problems that an end user will not encounter. 
 
 The following parent categories are envisioned as descriptive supplements to the above three categories of `feedback` `enhancement` `problems`. Whereas no more than one child category of each of the preceding will apply to a given ticket it would be permissible for multiple functionality labels to apply to a given issue ticket
 
-**Platform**
+**Environment**
 
-Subcategories- platform:Linux; platform:OSX; platform:Windows; platform:IE
+Example Subcategories- env:Linux; env:OSX; env:Windows; env:IE
+
+We use environment to capture what might otherwise be noted as `platform`. We do this for purposes of brevity and to reflect that for majority of the Toolbox tools (web hosted services) the platform category should include the Browser utilised by the end-user
 
 **Functionality**  
 `fn:<child-term>`  
