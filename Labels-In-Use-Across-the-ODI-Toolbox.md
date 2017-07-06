@@ -63,7 +63,7 @@ There are a set number of subcategories labelled in this conventions `fn:SnakeCa
 - fn:Notification 
 - fn:Localisation
 
-These functionality labels are intended to be paired with the Type labels from earlier. For instance `i:enhancement` and `fn:Usability` would be paired to capture a User Experience enhancement
+These functionality labels are intended to be paired with the Type labels from earlier. For instance `i:enhancement` and `fn:Usability` would be paired to capture a User Experience enhancement. `i:optimisation` would be most commonly paired with `fn:Operations` or `fn:Development`
 
 There are additionally a number of functionality subcategories labelled in the convention `fn:hyphen-cased-category`. Rather than Functionality these labels can be considered functions specific to the app/tool in question. These labels have the colour #c2e0c6 and apply only to selected toolbox applications. An example of this would be the category `fn:questionairre` which is a suitable label for both Open Data Certificates and Open Data Pathway but less applicable to the Data Publication Applications in the Toolbox.
 
