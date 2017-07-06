@@ -54,7 +54,7 @@ We use environment to capture what might otherwise be noted as `platform`. We do
 Subcategories  
 The Functionality Category is distinct in having two tiers of subcategory
 
-There are a set number of subcategories labelled in this conventions `fn:SnakeCaseCategory` that apply across all of the toolbox. These categories have the colour #0e8a16, and currently include;
+There are a set number of subcategories labelled in this conventions `fn:SnakeCaseCategory` that apply across all of the toolbox. This captures Functionality common to all apps. These categories have the colour #0e8a16, and currently include;
 - fn:Documentation 
 - fn:Performance
 - fn:Styling
@@ -63,5 +63,5 @@ There are a set number of subcategories labelled in this conventions `fn:SnakeCa
 - fn:Notification 
 - fn:Localisation
 
-There are additionally a number of functionality subcategories labelled in the convention `fn:hyphen-cased-category`. These labels have the colour #c2e0c6 and apply only to selected toolbox applications. An example of this would be the category `fn:questionairre` which is a suitable label for both Open Data Certificates and Open Data Pathway but less applicable to the Data Publication Applications in the Toolbox.
+There are additionally a number of functionality subcategories labelled in the convention `fn:hyphen-cased-category`. Rather than Functionality these labels can be considered functions specific to the app/tool in question. These labels have the colour #c2e0c6 and apply only to selected toolbox applications. An example of this would be the category `fn:questionairre` which is a suitable label for both Open Data Certificates and Open Data Pathway but less applicable to the Data Publication Applications in the Toolbox.
 
