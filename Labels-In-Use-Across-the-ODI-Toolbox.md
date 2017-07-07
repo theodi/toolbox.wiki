@@ -18,7 +18,6 @@ The Status and Administrative categories are utilised to manage the ticket flow 
 
 This group of three categories are envisioned as the anchor labels insofar as all issues filed against a repository are likely to contain one of the following. Accordingly it is also envisioned that no more than one subcategory of each parent category will apply to a given issue ticket.
 
-![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-feedback.png)  
 **Feedback**  
 `feedback:<child-term>`
 
