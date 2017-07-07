@@ -14,10 +14,11 @@ Example Subcategories - status:requires-replication; status:on-hold; status:in-p
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
-![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/base_toolbox_labels.png)
+![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-anchor-labels.png)
 
 This group of three categories are envisioned as the anchor labels insofar as all issues filed against a repository are likely to contain one of the following. Accordingly it is also envisioned that no more than one subcategory of each parent category will apply to a given issue ticket.
 
+![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-feedback.png)  
 **Feedback**  
 `feedback:<child-term>`
 
@@ -48,6 +49,7 @@ Example Subcategories- env:Linux; env:OSX; env:Windows; env:IE
 
 We use environment to capture what might otherwise be noted as `platform`. We do this for purposes of brevity and to reflect that for majority of the Toolbox tools (web hosted services) the platform category should include the Browser utilised by the end-user
 
+
 **Functionality**  
 `fn:<child-term>`  
 
@@ -55,6 +57,9 @@ Subcategories
 The Functionality Category is distinct in having two tiers of subcategory
 
 There are a set number of subcategories labelled in this conventions `fn:SnakeCaseCategory` that apply across all of the toolbox. This captures Functionality common to all apps. These categories have the colour #0e8a16, and currently include;
+
+![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-functionality.png)
+
 - fn:Documentation 
 - fn:Performance
 - fn:Styling
@@ -64,6 +69,8 @@ There are a set number of subcategories labelled in this conventions `fn:SnakeCa
 - fn:Localisation
 
 These functionality labels are intended to be paired with the Type labels from earlier. For instance `i:enhancement` and `fn:Usability` would be paired to capture a User Experience enhancement. `i:optimisation` would be most commonly paired with `fn:Operations` or `fn:Development`
+
+![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-functions.png)
 
 There are additionally a number of functionality subcategories labelled in the convention `fn:hyphen-cased-category`. Rather than Functionality these labels can be considered functions specific to the app/tool in question. These labels have the colour #c2e0c6 and apply only to selected toolbox applications. An example of this would be the category `fn:questionairre` which is a suitable label for both Open Data Certificates and Open Data Pathway but less applicable to the Data Publication Applications in the Toolbox.
 
