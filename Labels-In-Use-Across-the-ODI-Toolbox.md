@@ -19,7 +19,7 @@ The Status and Administrative categories are utilised to manage the ticket flow 
 This group of three categories are envisioned as the anchor labels insofar as all issues filed against a repository are likely to contain one of the following. Accordingly it is also envisioned that no more than one subcategory of each parent category will apply to a given issue ticket.
 
 **Feedback**  
-`feedback:<child-term>`
+`f:<child-term>`
 
 Example Subcategories - f:feature-request; f:question; f:help-wanted
 
@@ -27,7 +27,7 @@ The feedback category has two important functions - feature requests and discuss
 It's important to note that feature requests should lead on the technical detail and motivation for the addition. Discussion on which feature requests to prioritise takes place on the [ODI Public Roadmap](https://trello.com/b/2xc7Q0kd/labs-public-toolbox-roadmap) - linking a card on that board to a ticket on the repo is the desired workflow.   
 
 **Improvements**  
-`enhance:<child-term>`
+`i:<child-term>`
 
 Example Subcategories - i:enhancement; i:UX; i:UI; i:optimisation
 
