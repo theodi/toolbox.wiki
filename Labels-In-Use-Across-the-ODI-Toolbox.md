@@ -11,7 +11,9 @@ All the labels common to each toolbox tool are duplicated within this repository
 >Example Subcategories - status:requires-replication; status:on-hold; status:in-progress 
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
-These labels are to-be-determined for now, pending decision on best way to indicate and allocate severity and priority.  
+These labels are to-be-determined for now.
+
+
 Additional labels that are pending definition for the Toolbox are `priority`, `severity` categories.  
 _________________________________
 
@@ -46,18 +48,18 @@ The following parent categories are envisioned as descriptive supplements to the
 
 **Environment**
 `env:<subcategory>`
->Example Subcategories- env:Linux; env:OSX; env:Windows; env:IE
+>Example Subcategories- env:linux; env:OSX; env:windows; env:IE
 
 We use environment to capture what might otherwise be noted as `platform`. We do this for purposes of brevity and to reflect that for majority of the Toolbox tools (web hosted services) the platform category should include the Browser utilised by the end-user
 
 
 **Functionality**  
-`fn:<child-term>`  
+`fn:<ChildTerm> / fn:<child-term>`  
 
 **Subcategories**  
-The Functionality Category is distinct in having two tiers of subcategory
+The Functionality Category is distinct in having two tiers of subcategory. It departs from the convention across the preceding labels in employing different casing conventions for the respective tiers of subcategory.
 
-There are a set number of subcategories labelled in this conventions `fn:SnakeCaseCategory` that apply across all of the toolbox. This captures Functionality common to all apps. These categories have the colour #0e8a16, and currently include;
+Subcategories labelled in the convention eg `fn:SnakeCaseCategory` captures Functionality common to all apps across the Toolbox. These categories have the colour #0e8a16, and currently include;
 
 ![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-functionality.png)
 
