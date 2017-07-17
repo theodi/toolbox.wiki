@@ -69,3 +69,4 @@ These functionality labels are intended to be paired with the Type labels from e
 
 There are additionally a number of functionality subcategories labelled in the convention `fn:hyphen-cased-category`. Rather than Functionality these labels can be considered functions specific to the app/tool in question. These labels have the colour #c2e0c6 and apply only to selected toolbox applications. An example of this would be the category `fn:questionairre` which is a suitable label for both Open Data Certificates and Open Data Pathway but less applicable to the Data Publication Applications in the Toolbox.
 
+### Copying Labels for Use Across Other Repositories
