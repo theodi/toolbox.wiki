@@ -80,4 +80,5 @@ If you'd like to copy our labelling convention please do this
 
 Download the [label's master file]((https://github.com/theodi/toolbox/blob/master/.github/labels.json))  
 Install [Github Label Manager](https://www.npmjs.com/package/github-label-manager), following instructions for generating tokens  
-execute `glm import <repo-name> <path-to-json-file>`
+execute `glm import <organisation-name:repo-name> <path-to-json-file>`  
+Note that if you are importing to a personal repository you will not need to include `organisation-name:` in the above command
