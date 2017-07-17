@@ -37,9 +37,9 @@ It's important to note that feature requests should lead on the technical detail
 The Improvements category is intended to capture issues relating to enhancing or optimising User Experience. For example user facing or user encountered improvements should be labelled with `i:enhancement` whereas improvements that pertain to non-user facing code should be labelled `i:optimisation`. Any issues with this label should utilise the functionality labels for greater granularity of specifying the issue  
 
 **Problems**  
-`p:<subcategory>`
+`problem:<subcategory>`
 
->Example Subcategories - p:bug; p:production; p:security;
+>Example Subcategories - problem:bug; problem:production; problem:security;
 
 The problems category captures any errors reported on a toolbox. Bugs refers to user facing or user encountered errors. Production refers to errors that developers working on the code may encounter while setting up a local dev environment or while they are working on a separate issue - these are generally problems that an end user will not encounter. 
 _____________
