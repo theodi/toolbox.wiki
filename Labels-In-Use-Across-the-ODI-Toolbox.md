@@ -47,11 +47,10 @@ _____________
 The following parent categories are envisioned as descriptive supplements to the above three categories of `feedback` `improvements` `problems`. Whereas no more than one child category of each of the preceding will apply to a given ticket it would be permissible for multiple functionality labels to apply to a given issue ticket
 
 **Environment**
-`env:<subcategory>`
->Example Subcategories- env:linux; env:OSX; env:windows; env:IE
+`e:<subcategory>`
+>Example Subcategories- e:linux; e:OSX; e:windows; e:IE
 
 We use environment to capture what might otherwise be noted as `platform`. We do this for purposes of brevity and to reflect that for majority of the Toolbox tools (web hosted services) the platform category should include the Browser utilised by the end-user
-
 
 **Functionality**  
 `fn:<ChildTerm> / fn:<child-term>`  
