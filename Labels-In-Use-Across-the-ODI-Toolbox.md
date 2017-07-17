@@ -73,6 +73,12 @@ There are additionally a number of functionality subcategories labelled in the c
 
 The following represents all labels in use across 5 of the Tools - Certificates is being reviewed and triaged and subsequent to that processes completion it will likewise be included here.
 
+The currently active labels within the Toolbox can be found [here](https://github.com/theodi/toolbox/blob/master/.github/labels.json)
+
 ### Copying Labels for Use Across Other Repositories
 
 If you'd like to copy our labelling convention please do this
+
+Download the [label's master file]((https://github.com/theodi/toolbox/blob/master/.github/labels.json))  
+Install [Github Label Manager](https://www.npmjs.com/package/github-label-manager), following instructions for generating tokens  
+execute `glm import <repo-name> <path-to-json-file>`
