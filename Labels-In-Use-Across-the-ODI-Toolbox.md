@@ -71,6 +71,8 @@ There are additionally a number of functionality subcategories labelled in the c
 
 ### All Labels in Use
 
+The following represents all labels in use across 5 of the Tools - Certificates is being reviewed and triaged and subsequent to that processes completion it will likewise be included here.
+
 ### Copying Labels for Use Across Other Repositories
 
 If you'd like to copy our labelling convention please do this
