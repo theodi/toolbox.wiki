@@ -4,7 +4,7 @@ All the labels common to each toolbox tool are duplicated within this repository
 
 **Administrative**  
 `admin:<subcategory>`  
->Example Subcategories: - admin:invalid; admin:duplicate; admin:specification  
+>Example Subcategories: - admin:invalid; admin:duplicate; admin:relocate; admin:specification  
 
 **Status**   
 `status:<subcategory>`  
