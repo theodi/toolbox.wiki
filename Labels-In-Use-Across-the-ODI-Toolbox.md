@@ -11,7 +11,8 @@ All the labels common to each toolbox tool are duplicated within this repository
 >Example Subcategories - status:requires-replication; status:on-hold; status:in-progress 
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
-These labels are to be determined for now, pending decision on best way to indicate and allocate severity and priority.  
+These labels are to-be-determined for now, pending decision on best way to indicate and allocate severity and priority.  
+Additional labels that are pending definition for the Toolbox are `priority`, `severity` categories.  
 _________________________________
 
 ![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-anchor-labels.png)
