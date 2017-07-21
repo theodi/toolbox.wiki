@@ -37,7 +37,7 @@ Difficulty labels are an additional category available for managing issue work f
 Priority labels should be used to manage issue triage.
 
 #### Severity
-`s:subcategory`
+`s:<subcategory>`
 > Example Subcategories - s:critical, s:acute, s:moderate, s:trivial
 
 The severity category is applied exclusively to bugs. Its a nominal scale decreasing from Critical to Trivial and should indicate how breaking the bug reported is.
