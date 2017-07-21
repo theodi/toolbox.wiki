@@ -1,27 +1,40 @@
+### Labels 
 The ODI Toolbox utilises Github labels for organising tickets. Colour coding and prefixing of labels are employed to aid navigation. There are N parent labels, with at most 3 children/subcategories per parent/category (with the exception of the functionality categories). The Labels categories and subcategories are as follows.
 
 All the labels common to each toolbox tool are duplicated within this repository **even though** not all of them will be utilised in this repository in order to provide an overview of labels you can expect to encounter across the Toolbox
 
-**Administrative**  
+#### Administrative  
 `admin:<subcategory>`  
 >Example Subcategories: - admin:invalid; admin:duplicate; admin:relocate; admin:specification  
 
-**Status**   
+#### Status   
 `status:<subcategory>`  
->Example Subcategories - status:requires-replication; status:on-hold; status:in-progress 
+>Example Subcategories - status:requires-replication; status:on-hold; status:in-progress ; status:blocked
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 These labels are to-be-determined for now.
 
+#### Priority
+`p:<subcategory>`
+> Example Subcategories - p:low, p:medium, p:high
 
-Additional labels that are pending definition for the Toolbox are `priority`, `severity` categories.  
+#### Difficulty
+`<numeric-value>`
+> 1;2;3;4;5
+Difficulty labels are assigned in ordinal values from 1 - 4/5 and indicates how much work an issue should take to complete. It's an approximation of Task Points practice in sprint planning
+
+#### Severity
+`s:subcategory`
+> Example Subcategories - s:critical, s:acute, s:moderate, s:trivial
+
+The severity category is applied exclusively to bugs. Its a nominal scale decreasing from Critical to Trivial and should indicate how breaking the bug reported is.
 _________________________________
 
 ![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-anchor-labels.png)
 
 This group of three categories are envisioned as the anchor labels insofar as all issues filed against a repository are likely to contain one of the following. Accordingly it is also envisioned that no more than one subcategory of each parent category will apply to a given issue ticket.
 
-**Feedback**  
+#### Feedback
 `f:<subcategory>`
 
 >Example Subcategories - f:feature-request; f:question; f:help-wanted
@@ -29,14 +42,14 @@ This group of three categories are envisioned as the anchor labels insofar as al
 The feedback category has two important functions - feature requests and discussions. Any issue which isn't an enhancement or a bug that amounts to a request for a feature addition should be labelled with `f:feature-request`. Any issue which escapes categorisation from the other main categories should be labelled as either `f:question` or `f:help-wanted`.  
 It's important to note that feature requests should lead on the technical detail and motivation for the addition. Discussion on which feature requests to prioritise takes place on the [ODI Public Roadmap](https://trello.com/b/2xc7Q0kd/labs-public-toolbox-roadmap) - linking a card on that board to a ticket on the repo is the desired workflow.   
 
-**Improvements**  
+#### Improvements  
 `i:<subcategory>`
 
 >Example Subcategories - i:enhancement; i:UX; i:UI; i:optimisation
 
 The Improvements category is intended to capture issues relating to enhancing or optimising User Experience. For example user facing or user encountered improvements should be labelled with `i:enhancement` whereas improvements that pertain to non-user facing code should be labelled `i:optimisation`. Any issues with this label should utilise the functionality labels for greater granularity of specifying the issue  
 
-**Problems**  
+#### Problems  
 `problem:<subcategory>`
 
 >Example Subcategories - problem:bug; problem:production; problem:security;
@@ -46,13 +59,13 @@ _____________
 
 The following parent categories are envisioned as descriptive supplements to the above three categories of `feedback` `improvements` `problems`. Whereas no more than one child category of each of the preceding will apply to a given ticket it would be permissible for multiple functionality labels to apply to a given issue ticket
 
-**Environment**
+#### Environment
 `e:<subcategory>`
 >Example Subcategories- e:linux; e:OSX; e:windows; e:IE
 
 We use environment to capture what might otherwise be noted as `platform`. We do this for purposes of brevity and to reflect that for majority of the Toolbox tools (web hosted services) the platform category should include the Browser utilised by the end-user
 
-**Functionality**  
+#### Functionality  
 `fn:<ChildTerm> / fn:<child-term>`  
 
 **Subcategories**  
