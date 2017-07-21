@@ -11,7 +11,9 @@ The ODI Toolbox utilises Github labels for organising tickets. Colour coding and
 [Problems](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#problems)  
 [Functionality](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#functionality)  
 
-All the labels common to each toolbox tool are duplicated within this repository **even though** not all of them will be utilised in this repository in order to provide an overview of labels you can expect to encounter across the Toolbox
+All the labels common to each toolbox tool are duplicated within this repository **even though** not all of them will be utilised in this repository in order to provide an overview of labels you can expect to encounter across the Toolbox.
+
+In the labels below the convention (unless noted otherwise) is to prefix labels with the first initial of the category to which they belong. This keeps related labels group when assigning and filtering by labels. Where more than one initial is used as a prefix usually owes to repetition of primary initials among the categories. Where the character of a category can be captured in a truncated number of characters this is employed as an alternative to initials.  
 
 #### Administrative  
 `admin:<subcategory>`  
@@ -25,8 +27,8 @@ All the labels common to each toolbox tool are duplicated within this repository
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
 #### Estimate
-`e:<initial>`
-> Subcategories - e:minor; e:moderate; e:major  
+`est:<initial>`
+> Subcategories - est:minor; est:moderate; est:major  
 
 Estimate labels are an additional category available for managing issue work flow. They are assigned to indicate how much work is estimated in order to complete an issue.
 
@@ -38,7 +40,7 @@ Priority labels should be used to manage issue triage.
 
 #### Severity
 `s:<subcategory>`
-> Subcategories - s:critical, s:acute, s:moderate, s:trivial
+> Subcategories - s:critical, s:acute, s:average, s:trivial
 
 The severity category is applied exclusively to bugs. Its a nominal scale decreasing from Critical to Trivial and should indicate how breaking the bug reported is.
 _________________________________
