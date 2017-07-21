@@ -24,11 +24,11 @@ All the labels common to each toolbox tool are duplicated within this repository
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
-#### Difficulty
-`difficulty:<initial>`
-> Subcategories - L:M:H  
+#### Estimate
+`e:<initial>`
+> Subcategories - e:minor; e:moderate; e:major  
 
-Difficulty labels are an additional category available for managing issue work flow. They are assigned a capitalised initial value ranging from L - H (Low to High) to indicate how much work is estimated in order to complete an issue. Difficulty is the only category to omit a category prefix (this is due to single initials being used as nominal values, prefixing with an additional initial would be redundant)
+Estimate labels are an additional category available for managing issue work flow. They are assigned to indicate how much work is estimated in order to complete an issue.
 
 #### Priority
 `p:<subcategory>`  
@@ -73,7 +73,7 @@ _____________
 The following parent categories are envisioned as descriptive supplements to the above three categories of `feedback` `improvements` `problems`. Whereas no more than one child category of each of the preceding will apply to a given ticket it would be permissible for multiple functionality labels to apply to a given issue ticket
 
 #### Environment
-`e:<subcategory>`
+`env:<subcategory>`
 >Example Subcategories- e:linux; e:OSX; e:windows; e:IE
 
 We use environment to capture what might otherwise be noted as `platform`. We do this for purposes of brevity and to reflect that for majority of the Toolbox tools (web hosted services) the platform category should include the Browser utilised by the end-user
