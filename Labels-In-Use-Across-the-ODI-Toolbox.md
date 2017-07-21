@@ -15,30 +15,30 @@ All the labels common to each toolbox tool are duplicated within this repository
 
 #### Administrative  
 `admin:<subcategory>`  
->Example Subcategories: - admin:invalid; admin:duplicate; admin:relocate; admin:specification  
+>Subcategories: - admin:invalid; admin:duplicate; admin:relocate; admin:specification  
 
 #### Status   
 `status:<subcategory>`  
->Example Subcategories  
+>Subcategories  
 > status:requires-replication; status:on-hold; status:in-progress ; status:blocked
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
 #### Difficulty
-`<numeric-value>`
-> Example Subcategories - 1;2;3;4;5  
+`difficulty:<initial>`
+> Subcategories - L:M:H  
 
-Difficulty labels are an additional category available for managing issue work flow. They are the only label category not to have a suffix, and are assigned in ordinal values from 1 - 5, to indicates how much work is estimated to complete an issue. It's an approximation of Task Points practice in sprint planning
+Difficulty labels are an additional category available for managing issue work flow. They are assigned a capitalised initial value ranging from L - H (Low to High) to indicate how much work is estimated in order to complete an issue. Difficulty is the only category to omit a category prefix (this is due to single initials being used as nominal values, prefixing with an additional initial would be redundant)
 
 #### Priority
 `p:<subcategory>`  
-> Example Subcategories - p:low, p:medium, p:high
+> Subcategories - p:low, p:medium, p:high
 
 Priority labels should be used to manage issue triage.
 
 #### Severity
 `s:<subcategory>`
-> Example Subcategories - s:critical, s:acute, s:moderate, s:trivial
+> Subcategories - s:critical, s:acute, s:moderate, s:trivial
 
 The severity category is applied exclusively to bugs. Its a nominal scale decreasing from Critical to Trivial and should indicate how breaking the bug reported is.
 _________________________________
@@ -50,7 +50,7 @@ This group of three categories are envisioned as the anchor labels insofar as al
 #### Feedback
 `f:<subcategory>`
 
->Example Subcategories - f:feature-request; f:question; f:help-wanted
+> Subcategories - f:feature-request; f:question; f:help-wanted
 
 The feedback category has two important functions - feature requests and discussions. Any issue which isn't an enhancement or a bug that amounts to a request for a feature addition should be labelled with `f:feature-request`. Any issue which escapes categorisation from the other main categories should be labelled as either `f:question` or `f:help-wanted`.  
 It's important to note that feature requests should lead on the technical detail and motivation for the addition. Discussion on which feature requests to prioritise takes place on the [ODI Public Roadmap](https://trello.com/b/2xc7Q0kd/labs-public-toolbox-roadmap) - linking a card on that board to a ticket on the repo is the desired workflow.   
@@ -58,14 +58,14 @@ It's important to note that feature requests should lead on the technical detail
 #### Improvements  
 `i:<subcategory>`
 
->Example Subcategories - i:enhancement; i:UX; i:UI; i:optimisation
+>Subcategories - i:enhancement; i:optimisation
 
 The Improvements category is intended to capture issues relating to enhancing or optimising User Experience. For example user facing or user encountered improvements should be labelled with `i:enhancement` whereas improvements that pertain to non-user facing code should be labelled `i:optimisation`. Any issues with this label should utilise the functionality labels for greater granularity of specifying the issue  
 
 #### Problems  
 `problem:<subcategory>`
 
->Example Subcategories - problem:bug; problem:production; problem:security;
+>Subcategories - problem:bug; problem:security;
 
 The problems category captures any errors reported on a toolbox. Bugs refers to user facing or user encountered errors. Production refers to errors that developers working on the code may encounter while setting up a local dev environment or while they are working on a separate issue - these are generally problems that an end user will not encounter. 
 _____________
