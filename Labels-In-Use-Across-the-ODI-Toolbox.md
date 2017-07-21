@@ -12,16 +12,19 @@ All the labels common to each toolbox tool are duplicated within this repository
 >Example Subcategories - status:requires-replication; status:on-hold; status:in-progress ; status:blocked
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
-These labels are to-be-determined for now.
 
-#### Priority
-`p:<subcategory>`
-> Example Subcategories - p:low, p:medium, p:high
 
 #### Difficulty
 `<numeric-value>`
-> 1;2;3;4;5
-Difficulty labels are assigned in ordinal values from 1 - 4/5 and indicates how much work an issue should take to complete. It's an approximation of Task Points practice in sprint planning
+> Example Subcategories - 1;2;3;4;5  
+
+Difficulty labels are an additional category available for managing issue work flow. They are the only label category not to have a suffix, and are assigned in ordinal values from 1 - 5, to indicates how much work is estimated to complete an issue. It's an approximation of Task Points practice in sprint planning
+
+#### Priority
+`p:<subcategory>`  
+> Example Subcategories - p:low, p:medium, p:high
+
+Priority labels should be used to manage issue triage.
 
 #### Severity
 `s:subcategory`
