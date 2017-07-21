@@ -20,9 +20,9 @@ In the labels below the convention (unless noted otherwise) is to prefix labels 
 >Subcategories: - admin:invalid; admin:duplicate; admin:relocate; admin:specification  
 
 #### Status   
-`status:<subcategory>`  
+`s:<subcategory>`  
 >Subcategories  
-> status:requires-replication; status:on-hold; status:in-progress ; status:blocked
+> s:requires-replication; s:on-hold; s:in-progress ; s:blocked
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
@@ -39,8 +39,8 @@ Estimate labels are an additional category available for managing issue work flo
 Priority labels should be used to manage issue triage.
 
 #### Severity
-`s:<subcategory>`
-> Subcategories - s:critical, s:acute, s:average, s:trivial
+`sv:<subcategory>`
+> Subcategories - sv:critical, sv:acute, sv:average, sv:trivial
 
 The severity category is applied exclusively to bugs. Its a nominal scale decreasing from Critical to Trivial and should indicate how breaking the bug reported is.
 _________________________________
@@ -76,7 +76,7 @@ The following parent categories are envisioned as descriptive supplements to the
 
 #### Environment
 `env:<subcategory>`
->Example Subcategories- e:linux; e:OSX; e:windows; e:IE
+>Example Subcategories- env:linux; env:OSX; env:windows; env:IE
 
 We use environment to capture what might otherwise be noted as `platform`. We do this for purposes of brevity and to reflect that for majority of the Toolbox tools (web hosted services) the platform category should include the Browser utilised by the end-user
 
