@@ -1,5 +1,15 @@
 ### Labels 
-The ODI Toolbox utilises Github labels for organising tickets. Colour coding and prefixing of labels are employed to aid navigation. There are N parent labels, with at most 3 children/subcategories per parent/category (with the exception of the functionality categories). The Labels categories and subcategories are as follows.
+The ODI Toolbox utilises Github labels for organising tickets. Colour coding and prefixing of labels are employed to aid navigation. There are 10 parent labels, with each possessing subcategories that further specify the labels function. The Labels categories and subcategories are as follows.
+
+[Administrative](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#administrative)  
+[Status](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/status)  
+[Difficulty](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#difficulty)  
+[Priority](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#priority)  
+[Severity](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#severity)  
+[Feedback](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#feedback)  
+[Improvements](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#improvements)  
+[Problems](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#problems)  
+[Functionality](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#functionality)  
 
 All the labels common to each toolbox tool are duplicated within this repository **even though** not all of them will be utilised in this repository in order to provide an overview of labels you can expect to encounter across the Toolbox
 
@@ -12,7 +22,6 @@ All the labels common to each toolbox tool are duplicated within this repository
 >Example Subcategories - status:requires-replication; status:on-hold; status:in-progress ; status:blocked
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
-
 
 #### Difficulty
 `<numeric-value>`
