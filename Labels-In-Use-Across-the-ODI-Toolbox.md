@@ -20,9 +20,9 @@ In the labels below the convention (unless noted otherwise) is to prefix labels 
 >Subcategories: - admin:invalid; admin:duplicate; admin:relocate; admin:specification  
 
 #### Status   
-`s:<subcategory>`  
+`st:<subcategory>`  
 >Subcategories  
-> s:requires-replication; s:on-hold; s:in-progress ; s:blocked
+> st:requires-replication; st:on-hold; st:in-progress ; st:blocked
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
@@ -39,8 +39,8 @@ Estimate labels are an additional category available for managing issue work flo
 Priority labels should be used to manage issue triage.
 
 #### Severity
-`sv:<subcategory>`
-> Subcategories - sv:critical, sv:acute, sv:average, sv:trivial
+`s:<subcategory>`
+> Subcategories - s:critical, s:acute, s:average, s:trivial
 
 The severity category is applied exclusively to bugs. Its a nominal scale decreasing from Critical to Trivial and should indicate how breaking the bug reported is.
 _________________________________
