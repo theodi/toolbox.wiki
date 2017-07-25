@@ -32,7 +32,7 @@ The Status and Administrative categories are utilised to manage the ticket flow 
 `est:<subcategory>`
 > Subcategories - est:minor; est:moderate; est:major  
 
-Estimate labels are an additional category available for managing issue work flow. They are assigned to indicate how much work is estimated in order to complete an issue.
+Estimate labels are an additional category available for managing issue work flow. They are assigned to indicate how much work is estimated in order to complete an issue. The subcategories ascend from minor to major in terms of urgency
 
 #### Priority
 `p:<subcategory>`  
@@ -42,12 +42,12 @@ Priority labels should be used to manage issue triage.
 
 #### Severity
 `s:<subcategory>`
-> Subcategories - s:critical; s:serious; s:moderate
+> Subcategories - s:moderate; s:serious; s:critical;  
 
-The severity category is applied exclusively to bugs. Its a nominal scale decreasing from Critical to Trivial and should indicate how breaking the bug reported is.
-A critical bug would be one resulting in loss of system responsiveness  
-A serious bug would be one resulting in such an impeded user experience as to deter the user from continued use  
-A moderate bug is one occurring at the cosmetic level of user experience, an irritant which does not impede system functionality  
+The severity category is applied exclusively to bugs. Its a nominal scale increasing from Moderate to Critical in terms of urgency.
+- A critical bug would be one resulting in loss of system responsiveness  
+- A serious bug would be one resulting in such an impeded user experience as to deter the user from continued use  
+- A moderate bug is one occurring at the cosmetic level of user experience, an irritant which does not impede system functionality  
 _________________________________
 
 ![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-anchor-labels.png)
