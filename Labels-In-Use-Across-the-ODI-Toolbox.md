@@ -22,7 +22,7 @@ In the labels below the convention (unless noted otherwise) is to prefix labels 
 #### Status   
 `st:<subcategory>`  
 >Subcategories  
-> st:requires-replication; st:on-hold; st:in-progress ; st:blocked
+> st:blocked; st:requires-replication; st:on-hold; st:in-progress; st:ready
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
@@ -60,7 +60,7 @@ It's important to note that feature requests should lead on the technical detail
 #### Improvements  
 `i:<subcategory>`
 
->Subcategories - i:enhancement; i:optimisation
+>Subcategories - i:enhancement; i:optimisation; i:tests
 
 The Improvements category is intended to capture issues relating to enhancing or optimising User Experience. For example user facing or user encountered improvements should be labelled with `i:enhancement` whereas improvements that pertain to non-user facing code should be labelled `i:optimisation`. Any issues with this label should utilise the functionality labels for greater granularity of specifying the issue  
 
