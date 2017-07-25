@@ -2,7 +2,7 @@
 The ODI Toolbox utilises Github labels for organising tickets. Colour coding and prefixing of labels are employed to aid navigation. There are 10 parent labels, with each possessing subcategories that further specify the labels function. The Labels categories and subcategories are as follows.
 
 [Administrative](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#administrative)  
-[Status](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/status)  
+[Status](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#status)  
 [Difficulty](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#difficulty)  
 [Priority](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#priority)  
 [Severity](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#severity)  
