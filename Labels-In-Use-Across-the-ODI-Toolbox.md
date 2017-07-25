@@ -3,7 +3,7 @@ The ODI Toolbox utilises Github labels for organising tickets. Colour coding and
 
 [Administrative](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#administrative)  
 [Status](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#status)  
-[Difficulty](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#difficulty)  
+[Estimate](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#estimate)  
 [Priority](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#priority)  
 [Severity](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#severity)  
 [Feedback](https://github.com/theodi/toolbox/wiki/Labels-In-Use-Across-the-ODI-Toolbox/#feedback)  
