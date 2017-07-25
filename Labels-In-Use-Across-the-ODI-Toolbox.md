@@ -40,12 +40,12 @@ Priority labels should be used to manage issue triage.
 
 #### Severity
 `s:<subcategory>`
-> Subcategories - s:critical; s:acute; s:trivial
+> Subcategories - s:critical; s:serious; s:moderate
 
 The severity category is applied exclusively to bugs. Its a nominal scale decreasing from Critical to Trivial and should indicate how breaking the bug reported is.
 A critical bug would be one resulting in loss of system responsiveness  
-An acute bug would be one resulting in such an impeded user experience as to deter the user from continued use  
-A trivial bug is one occurring at the cosmetic level of user experience, an irritant which does not relate to system functionality  
+A serious bug would be one resulting in such an impeded user experience as to deter the user from continued use  
+A moderate bug is one occurring at the cosmetic level of user experience, an irritant which does not impede system functionality  
 _________________________________
 
 ![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-anchor-labels.png)
