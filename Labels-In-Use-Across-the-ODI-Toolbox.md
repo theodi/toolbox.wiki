@@ -26,6 +26,8 @@ In the labels below the convention (unless noted otherwise) is to prefix labels 
 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
+![](https://github.com/theodi/toolbox/blob/master/assets/screenshots/gh-labels-estimate-priority-severity.png)
+
 #### Estimate
 `est:<subcategory>`
 > Subcategories - est:minor; est:moderate; est:major  
