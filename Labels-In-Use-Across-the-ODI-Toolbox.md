@@ -27,7 +27,7 @@ In the labels below the convention (unless noted otherwise) is to prefix labels 
 The Status and Administrative categories are utilised to manage the ticket flow and will usually be assigned to tickets by the team responsible for a given repository.  These labels have been preserved more or less as is across each of the repositories.
 
 #### Estimate
-`est:<initial>`
+`est:<subcategory>`
 > Subcategories - est:minor; est:moderate; est:major  
 
 Estimate labels are an additional category available for managing issue work flow. They are assigned to indicate how much work is estimated in order to complete an issue.
